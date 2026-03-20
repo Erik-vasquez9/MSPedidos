@@ -1,0 +1,6 @@
+@MSPedidos_HostAddress = http://localhost:5230
+
+GET {{MSPedidos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

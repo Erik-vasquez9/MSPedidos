@@ -1,0 +1,67 @@
+C:\Users\neshr\Desktop\MSInventario\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\neshr\Desktop\MSInventario\bin\Debug\net8.0\appsettings.json
+C:\Users\neshr\Desktop\MSInventario\bin\Debug\net8.0\MSInventario.exe
+C:\Users\neshr\Desktop\MSInventario\bin\Debug\net8.0\MSInventario.deps.json
+C:\Users\neshr\Desktop\MSInventario\bin\Debug\net8.0\MSInventario.runtimeconfig.json
+C:\Users\neshr\Desktop\MSInventario\bin\Debug\net8.0\MSInventario.dll
+C:\Users\neshr\Desktop\MSInventario\bin\Debug\net8.0\MSInventario.pdb
+C:\Users\neshr\Desktop\MSInventario\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\neshr\Desktop\MSInventario\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\neshr\Desktop\MSInventario\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\neshr\Desktop\MSInventario\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\neshr\Desktop\MSInventario\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\MSInventario.csproj.AssemblyReference.cache
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\MSInventario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\MSInventario.AssemblyInfoInputs.cache
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\MSInventario.AssemblyInfo.cs
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\MSInventario.csproj.CoreCompileInputs.cache
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\MSInventario.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\MSInventario.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\staticwebassets\msbuild.MSInventario.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\staticwebassets\msbuild.build.MSInventario.props
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.MSInventario.props
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.MSInventario.props
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\scopedcss\bundle\MSInventario.styles.css
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\MSInvent.1C86C2CD.Up2Date
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\MSInventario.dll
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\refint\MSInventario.dll
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\MSInventario.pdb
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\MSInventario.genruntimeconfig.cache
+C:\Users\neshr\Desktop\MSInventario\obj\Debug\net8.0\ref\MSInventario.dll
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\bin\Debug\net8.0\appsettings.json
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\bin\Debug\net8.0\MSInventario.exe
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\bin\Debug\net8.0\MSInventario.deps.json
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\bin\Debug\net8.0\MSInventario.runtimeconfig.json
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\bin\Debug\net8.0\MSInventario.dll
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\bin\Debug\net8.0\MSInventario.pdb
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\MSInventario.csproj.AssemblyReference.cache
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\MSInventario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\MSInventario.AssemblyInfoInputs.cache
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\MSInventario.AssemblyInfo.cs
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\MSInventario.csproj.CoreCompileInputs.cache
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\MSInventario.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\MSInventario.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\MSInventario.sourcelink.json
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\staticwebassets\msbuild.MSInventario.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\staticwebassets\msbuild.build.MSInventario.props
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.MSInventario.props
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.MSInventario.props
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\scopedcss\bundle\MSInventario.styles.css
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\MSInvent.1C86C2CD.Up2Date
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\MSInventario.dll
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\refint\MSInventario.dll
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\MSInventario.pdb
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\MSInventario.genruntimeconfig.cache
+C:\Users\neshr\Desktop\MS Pedidos\MSInventario\obj\Debug\net8.0\ref\MSInventario.dll
